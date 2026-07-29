@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.calculadora {
+  width: 320px;
+  background: #f2f2f2;
+  border-radius: 16px;
+  padding: 24px 24px 30px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo .marca {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #1a1a1a;
+}
+
+.logo .modelo {
+  font-size: 13px;
+  color: #4a4a4a;
+  margin-top: 2px;
+}
+
+.panel-solar {
+  width: 130px;
+  height: 42px;
+  background: #3a3a3a;
+  border-radius: 4px;
+}
+
+.pantalla {
+  background: #b9c9a9;
+  color: #1a1a1a;
+  border-radius: 6px;
+  padding: 22px 14px;
+  margin-bottom: 18px;
+  text-align: right;
+  font-size: 32px;
+  font-weight: 600;
+  min-height: 46px;
+  overflow-x: auto;
+  word-break: break-all;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  background: #a7b0d1;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 16px 0;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.05s ease;
+}
+
+button:hover {
+  filter: brightness(1.08);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+button.igual {
+  background: #8b96c2;
+}
+
+button.borrar {
+  background: #8b96c2;
+}
